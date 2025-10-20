@@ -1,0 +1,4 @@
+Dataset Size,Avg CPU Power (W),Duration (s),Energy (J)
+Small,19.09,130.0,2481.24
+Medium,14.04,616.0,8648.10
+Large,12.18,1384.0,16860.73
